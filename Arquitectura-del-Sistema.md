@@ -1,5 +1,3 @@
-# Arquitectura del Sistema
-
 **Sistema de Precios** está diseñado bajo una arquitectura **MVVM (Model-View-ViewModel)** estrictamente desacoplada, optimizada para operar sin bloqueos en el hilo principal (`0 ms` de latencia de entrada) y con una huella mínima de memoria RAM en dispositivos Android desde API 24 (Android 7.0).
 
 ---
