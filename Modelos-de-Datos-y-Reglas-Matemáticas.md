@@ -1,5 +1,3 @@
-# Modelos de Datos y Reglas Matemáticas
-
 Este documento detalla las estructuras de datos inmutables del dominio (`com.example.data.model`) y las fórmulas financieras (`com.example.util.MathUtils`) que gobiernan el cálculo de precios y márgenes.
 
 ---
